@@ -1,6 +1,6 @@
 # Vela 0.5.10 发布校验
 
-[官网](https://liyangalbert.github.io/Vela/) · [发布文件](https://github.com/LiyangAlbert/Vela/releases/tag/v0.5.10) · [SHA-256 校验清单](https://github.com/LiyangAlbert/Vela/releases/download/v0.5.10/SHA256SUMS.txt)
+[官网](https://rowanli.github.io/Vela/) · [发布文件](https://github.com/RowanLi/Vela/releases/tag/v0.5.10) · [SHA-256 校验清单](https://github.com/RowanLi/Vela/releases/download/v0.5.10/SHA256SUMS.txt)
 
 本版简化文件树图标。标题、文本视图切换和相关菜单共用一条圆角分支线和两个圆点。保留 0.5.9 的布局、导航逻辑和文件读取策略。
 
@@ -161,7 +161,7 @@ Windows x64 安装包 `Vela-Setup-0.4.11-x64.exe` 共 3,021,055 字节，未签�
 
 # Vela 0.4.9 验证记录
 
-[官网](https://liyangalbert.github.io/Vela/) · [发布文件](https://github.com/LiyangAlbert/Vela/releases/tag/v0.4.9) · [上一版记录](https://github.com/LiyangAlbert/Vela/blob/8b5a31c09d1abc1e843e546ee68c706004951595/VALIDATION.md)
+[官网](https://rowanli.github.io/Vela/) · [发布文件](https://github.com/RowanLi/Vela/releases/tag/v0.4.9) · [上一版记录](https://github.com/RowanLi/Vela/blob/8b5a31c09d1abc1e843e546ee68c706004951595/VALIDATION.md)
 
 ## 文件校验
 
