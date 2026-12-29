@@ -2,11 +2,14 @@
 
 [官网](https://rowanli.github.io/Vela/) · [发布文件](https://github.com/RowanLi/Vela/releases/tag/v0.5.10) · [SHA-256 校验清单](https://github.com/RowanLi/Vela/releases/download/v0.5.10/SHA256SUMS.txt)
 
+[离线网页修订版校验值](https://github.com/RowanLi/Vela/releases/download/v0.5.10/SHA256SUMS-r2.txt)对应新仓库地址。内嵌的 Windows 安装包与原版一致。
+
 本版简化文件树图标。标题、文本视图切换和相关菜单共用一条圆角分支线和两个圆点。保留 0.5.9 的布局、导航逻辑和文件读取策略。
 
 | 文件 | 字节 | SHA-256 |
 | --- | ---: | --- |
 | Vela-Setup-0.5.10-x64.exe | 3,169,444 | `c4e5825071f0dda1448e1813eb76acd5c64da17b95a680c482e0d3f83b1777c0` |
+| Vela-Web-0.5.10-r2.html | 4,279,067 | `5216ef4694e3e6efce8a65f751568c165ab6b15a8c7f434090028549c04fb0e8` |
 | Vela-Web-0.5.10.html | 4,279,076 | `44d907c10f7f095974107e9aa237b52d7f4384a6b9c1f8c8724f825d2a213ba5` |
 | Vela-Files-0.5.10.html | 817,577 | `250d9059a373713d18207c1d21355297d54c3eeae503ea905ef594562f642be6` |
 

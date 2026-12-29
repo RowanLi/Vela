@@ -11,7 +11,7 @@ const read=(path,encoding)=>readFileSync(file(path),encoding)
 const {version}=JSON.parse(read('../package.json','utf8'))
 if(!/^\d+\.\d+\.\d+$/.test(version))throw Error('Invalid Vela release version')
 const setup=`Vela-Setup-${version}-x64.exe`
-const webfile=`Vela-Web-${version}.html`
+const webfile=`Vela-Web-${version}${version === '0.5.10' ? '-r2' : ''}.html`
 const exe=read('../../out/'+setup),quick=read('../assets/Vela-Quickstart.zip')
 const sha=(bytes,format='hex')=>createHash('sha256').update(bytes).digest(format)
 const svg=read('../assets/vela.svg')

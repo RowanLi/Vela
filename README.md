@@ -4,7 +4,7 @@
 
 [Vela 0.5.10](https://github.com/RowanLi/Vela/releases/tag/v0.5.10) 支持在文件树中切换目录、复制项目结构，也可用双栏整理文件。
 
-[Vela 官网](https://rowanli.github.io/Vela/) · [离线网页](https://github.com/RowanLi/Vela/releases/download/v0.5.10/Vela-Web-0.5.10.html) · [Windows 安装包](https://github.com/RowanLi/Vela/releases/download/v0.5.10/Vela-Setup-0.5.10-x64.exe) · [运行接口](RUNTIME.md) · [文件校验](VALIDATION.md)
+[Vela 官网](https://rowanli.github.io/Vela/) · [离线网页](https://github.com/RowanLi/Vela/releases/download/v0.5.10/Vela-Web-0.5.10-r2.html) · [Windows 安装包](https://github.com/RowanLi/Vela/releases/download/v0.5.10/Vela-Setup-0.5.10-x64.exe) · [运行接口](RUNTIME.md) · [文件校验](VALIDATION.md)
 
 ## 首次连接
 

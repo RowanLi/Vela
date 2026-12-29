@@ -7,7 +7,7 @@ const read = (path, encoding) => readFileSync(new URL(path, import.meta.url), en
 const sha = (data, encoding = 'hex') => createHash('sha256').update(data).digest(encoding)
 const {version} = JSON.parse(read('../package.json', 'utf8'))
 const setup = `Vela-Setup-${version}-x64.exe`
-const webfile = `Vela-Web-${version}.html`
+const webfile = `Vela-Web-${version}${version === '0.5.10' ? '-r2' : ''}.html`
 const files = readdirSync(new URL('dist/', import.meta.url))
 assert.deepEqual(files.filter(name => /^Vela-Setup-.*\.exe$/i.test(name)), [setup], 'Outdated installer in dist')
 assert(!files.includes('shots'), 'Preview directory left in dist')
